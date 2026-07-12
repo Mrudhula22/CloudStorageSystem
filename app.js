@@ -6,7 +6,7 @@ const path = require("path");
 const connectDB = require("./config/db");
 const authRoutes = require("./routes/auth");
 
-const File = require("./models/File");
+const File = require("./models/file");
 
 const s3 = require("./config/s3");
 const {

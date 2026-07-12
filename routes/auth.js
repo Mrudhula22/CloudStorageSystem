@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 
 const User = require("../models/User");
-const File = require("../models/File");
+const File = require("../models/file");
 
 const multer = require("multer");
 const fs = require("fs");
