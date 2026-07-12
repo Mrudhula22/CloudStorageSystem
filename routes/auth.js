@@ -5,13 +5,6 @@ const User = require("../models/User");
 const File = require("../models/File");
 
 const multer = require("multer");
-const express = require("express");
-const router = express.Router();
-
-const User = require("../models/User");
-const File = require("../models/File");
-
-const multer = require("multer");
 const fs = require("fs");
 
 const s3 = require("../config/s3");
